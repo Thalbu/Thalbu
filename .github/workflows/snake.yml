@@ -20,6 +20,9 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
+      - name: desacelera a animação
+        run: perl -pi -e 's/(\d+)ms/($1*2)."ms"/ge' dist/*.svg
+
       - uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
         with:
           target_branch: output
