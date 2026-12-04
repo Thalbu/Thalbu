@@ -23,6 +23,13 @@ Há mais de 4 anos construo sistemas onde erro custa dinheiro: processamento de 
 
 **Domínio:** ISO 8583 · processamento de cartões · conciliação · APIs REST · BPM
 
+## 🐍 Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thalbu/Thalbu/output/github-snake-dark.svg">
+  <img alt="Cobrinha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Thalbu/Thalbu/output/github-snake.svg">
+</picture>
+
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tainan-albuquerque/)
