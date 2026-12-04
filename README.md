@@ -6,7 +6,7 @@ Há mais de 4 anos construo sistemas onde erro custa dinheiro: processamento de 
 
 - 💳 Trabalho no core de um sistema de cartões, com Node.js, TypeScript, Fastify e MongoDB
 - 🧪 Gosto de entender o sistema inteiro antes de mexer numa peça, e de deixar teste onde antes havia suposição
-- 🔌 Na LEVTY modelei processos de negócio ponta a ponta e integrações com terceiros na plataforma SYDLE ONE
+- 🔌 Também modelei processos de negócio ponta a ponta e integrações com terceiros na plataforma SYDLE ONE
 - 🎓 Engenharia Elétrica pela UFMG, ênfase em Computação, com intercâmbio na Universidad de Zaragoza
 - 🌎 Português nativo, espanhol fluente e inglês avançado
 
