@@ -4,7 +4,7 @@
 
 Há mais de 4 anos construo sistemas onde erro custa dinheiro: processamento de cartões, mensageria ISO 8583, conciliação de transações e integrações entre plataformas.
 
-- 💳 Trabalho no core de um sistema de cartões, com Node.js, TypeScript, Fastify e MongoDB
+- 💳 Atuei no core de um sistema de cartões, com Node.js, TypeScript, Fastify e MongoDB
 - 🧪 Gosto de entender o sistema inteiro antes de mexer numa peça, e de deixar teste onde antes havia suposição
 - 🔌 Também modelei processos de negócio ponta a ponta e integrações com terceiros na plataforma SYDLE ONE
 - 🎓 Engenharia Elétrica pela UFMG, ênfase em Computação, com intercâmbio na Universidad de Zaragoza
